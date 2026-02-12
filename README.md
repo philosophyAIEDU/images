@@ -1,7 +1,3 @@
-# 🦞 OpenClaw Blog Image Generator
-
-Gemini AI를 활용하여 OpenClaw 교육 블로그 글에 필요한 9개의 이미지를 한 번에 자동 생성하는 Streamlit 앱입니다.
-
 ## 🚀 설치 및 실행
 
 ### 1단계: 패키지 설치
